@@ -29,11 +29,15 @@ dependencies = [
 
 [project.optional-dependencies]
 sim = ["pybullet>=3.0"]
-tests = ["pytest", "pytest-cov", "mypy", "ruff>=0.9.0", "black>=25.1.0,<26"]
+tests = ["pytest", "pytest-cov", "mypy", "ruff>=0.9.0"]
 
 [project.urls]
+Homepage = "https://markusknauer.github.io/projects/irosa/"
 Code = "https://github.com/DLR-RM/IROSA"
-ArXiv = "https://arxiv.org/abs/2505.00861"
+Paper = "https://doi.org/10.1109/LRA.2026.3671560"
+ArXiv = "https://arxiv.org/abs/2603.03897"
+"Code Ocean" = "https://codeocean.com/capsule/7653217/tree"
+Video = "https://youtu.be/5qctQ9AiyxI"
 
 [tool.setuptools.packages.find]
 include = ["irosa*"]
@@ -47,13 +51,6 @@ line-length = 127
 [tool.ruff.lint]
 select = ["E", "F", "W", "I"]
 ignore = ["E501"]
-
-[tool.black]
-line-length = 127
-
-[tool.isort]
-profile = "black"
-line_length = 127
 
 [tool.mypy]
 ignore_missing_imports = true

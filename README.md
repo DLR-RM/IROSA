@@ -1,10 +1,11 @@
 # IROSA: Interactive Robot Skill Adaptation using Natural Language
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![Paper: IEEE RA-L](https://img.shields.io/badge/IEEE%20RA--L-2026-00629B.svg)](https://doi.org/10.1109/LRA.2026.3671560)
+[![arXiv](https://img.shields.io/badge/arXiv-2603.03897-b31b1b.svg)](https://arxiv.org/abs/2603.03897)
+[![Code Ocean](https://img.shields.io/badge/Code%20Ocean-runnable%20capsule-1e88e5.svg)](https://codeocean.com/capsule/7653217/tree)
 [![CI](https://github.com/DLR-RM/IROSA/actions/workflows/ci.yml/badge.svg)](https://github.com/DLR-RM/IROSA/actions/workflows/ci.yml)
-
-<base target="_blank">
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Authors: [Markus Knauer](https://markusknauer.github.io/), Samuel Bustamante Gomez, Thomas Eiband, Alin Albu-Schäffer, Freek Stulp, and João Silvério
 
@@ -13,14 +14,14 @@ Research Scientist @ German Aerospace Center (DLR), Institute of Robotics and Me
 Doctoral candidate & Teaching Assistant @ Technical University of Munich (TUM), Germany.
 
 This repository contains the open-source code for our paper on interactive robot skill adaptation using natural language and tool-based LLM architectures.
+🏆 IROSA received a **Next-Gen Spotlight Award at IEEE ICRA 2026**.
 
-If you are interested, you can find similar projects on [https://markusknauer.github.io](https://markusknauer.github.io/)
+**[Project page](https://markusknauer.github.io/projects/irosa/)** | [IEEE paper](https://doi.org/10.1109/LRA.2026.3671560) | [arXiv paper](https://arxiv.org/abs/2603.03897) | [DLR elib](https://elib.dlr.de/223194/) | [Runnable capsule on Code Ocean](https://codeocean.com/capsule/7653217/tree) | [YouTube](https://youtu.be/5qctQ9AiyxI)
 
-[IEEE paper](https://ieeexplore.ieee.org/document/11425760) | [ArXiv paper](https://arxiv.org/abs/2505.00861) | [ELIB paper](https://elib.dlr.de/223194/) | [YouTube](https://youtu.be/5qctQ9AiyxI)
+More projects on interactive robot learning: [markusknauer.github.io](https://markusknauer.github.io/)
 
 
 ## Video (Link to YouTube)
-*Ctrl+Click to open links in a new tab*
 
 <div align="center">
   <a href="https://www.youtube.com/watch?v=5qctQ9AiyxI" target="_blank"><img src="images/IROSA_Thumbnail.jpg" hspace="3%" vspace="60px"></a>
@@ -114,6 +115,11 @@ irosa/
 The KMP algorithm used in this project is based on our previous work on task-parameterized movement primitives:
 - **Code**: [DLR-RM/interactive-incremental-learning](https://github.com/DLR-RM/interactive-incremental-learning)
 - **Paper**: M. Knauer et al., "Interactive incremental learning of generalizable skills with local trajectory modulation," IEEE RA-L, 2025.
+- **Project page**: [LOCI](https://markusknauer.github.io/projects/loci/)
+
+Follow-up work building on IROSA:
+- [CLASP](https://markusknauer.github.io/projects/clasp/) — language-driven selection and composition of several skills
+- [MOMO](https://markusknauer.github.io/projects/momo/) — IROSA's language interface combined with physical and graphical skill adaptation
 
 
 ## Setup

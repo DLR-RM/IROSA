@@ -65,3 +65,5 @@ def test_kmp_core_predict():
 
     assert mean.shape == (20, 1)
     assert cov.shape == (20, 20)
+    assert np.isfinite(mean).all()
+    assert np.isfinite(cov).all()

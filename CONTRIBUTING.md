@@ -24,9 +24,8 @@ make test            # run tests
 
 ### Code Style
 
-- Code is formatted with [ruff](https://docs.astral.sh/ruff/) and [black](https://black.readthedocs.io/)
+- Code is formatted and linted with [ruff](https://docs.astral.sh/ruff/)
 - Type annotations are checked with [mypy](https://mypy-lang.org/)
-- Linting is done with ruff
 
 ### Running Individual Checks
 

@@ -13,8 +13,8 @@ lint:
 	ruff check irosa/ tests/ examples/
 
 format:
+	ruff check --select I --fix irosa/ tests/ examples/
 	ruff format irosa/ tests/ examples/
-	black irosa/ tests/ examples/
 
 type:
 	mypy irosa/
