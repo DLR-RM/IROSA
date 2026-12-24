@@ -9,9 +9,10 @@
 
 Authors: [Markus Knauer](https://markusknauer.github.io/), Samuel Bustamante Gomez, Thomas Eiband, Alin Albu-Schäffer, Freek Stulp, and João Silvério
 
-Responsible: Markus Knauer (markus.knauer@dlr.de)
-Research Scientist @ German Aerospace Center (DLR), Institute of Robotics and Mechatronics, Munich, Germany &
+Responsible: Markus Knauer (m.knauer@tum.de)
+Senior ML Engineer @ [Athenyx Robotics](https://athenyxrobotics.com/) &
 Doctoral candidate & Teaching Assistant @ Technical University of Munich (TUM), Germany.
+This work was done at the German Aerospace Center (DLR), Institute of Robotics and Mechatronics.
 
 This repository contains the open-source code for our paper on interactive robot skill adaptation using natural language and tool-based LLM architectures.
 🏆 IROSA received a **Next-Gen Spotlight Award at IEEE ICRA 2026**.
