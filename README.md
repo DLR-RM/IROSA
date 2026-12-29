@@ -9,7 +9,7 @@
 
 Authors: [Markus Knauer](https://markusknauer.github.io/), Samuel Bustamante Gomez, Thomas Eiband, Alin Albu-Schäffer, Freek Stulp, and João Silvério
 
-Responsible: Markus Knauer (markus.knauer@dlr.de)
+Responsible: Markus Knauer (m.knauer@tum.de)
 Research Scientist @ German Aerospace Center (DLR), Institute of Robotics and Mechatronics, Munich, Germany &
 Doctoral candidate & Teaching Assistant @ Technical University of Munich (TUM), Germany.
 

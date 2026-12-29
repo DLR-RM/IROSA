@@ -5,7 +5,7 @@
 #                                                                              #
 # Date: 2025                                                                   #
 # Author: Markus Knauer                                                        #
-# E-mail: markus.knauer@dlr.de                                                 #
+# E-mail: m.knauer@tum.de                                                      #
 # Website: https://github.com/DLR-RM/IROSA                                    #
 ################################################################################
 

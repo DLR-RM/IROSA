@@ -9,7 +9,7 @@ description = "IROSA: Interactive Robot Skill Adaptation using Natural Language.
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
-authors = [{ name = "Markus Knauer", email = "markus.knauer@dlr.de" }]
+authors = [{ name = "Markus Knauer", email = "m.knauer@tum.de" }]
 keywords = ["robot learning", "LLM", "tool use", "movement primitives", "natural language"]
 classifiers = [
     "Operating System :: OS Independent",
